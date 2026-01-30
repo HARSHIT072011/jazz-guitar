@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lessons</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+  <div class="logo">JAZZ GUITAR</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="https://www.pickupmusic.com/tools/guitar-tuner" target="_blank" rel="noreferrer">Tuner</a>
+  </nav>
+</header>
+
+<main class="lessons-page">
+  <section class="lessons-hero">
+    <h1>Lessons</h1>
+    <p>Tap a tab to explore free and premium jazz guitar lessons.</p>
+  </section>
+
+  <section class="lesson-tabs fade">
+    <input type="radio" name="lesson-tabs" id="tab-free" checked>
+    <input type="radio" name="lesson-tabs" id="tab-premium">
+
+    <div class="tabs">
+      <label for="tab-free">Free Lessons</label>
+      <label for="tab-premium">Premium Lessons</label>
+    </div>
+
+    <div class="tab-panels">
+      <div class="tab-panel" id="panel-free">
+        <div class="lesson-card">
+          <img src="image/guitar.png" alt="Guitar Types and Parts">
+          <div>
+            <h3>Guitar Types and Parts</h3>
+            <span>Lesson 1</span>
+          </div>
+        </div>
+        <div class="lesson-card">
+          <img src="image/guitar.png" alt="What Are Strings">
+          <div>
+            <h3>What Are Strings</h3>
+            <span>Lesson 2</span>
+          </div>
+        </div>
+        <div class="lesson-card">
+          <img src="image/guitar.png" alt="Frets">
+          <div>
+            <h3>Frets</h3>
+            <span>Lesson 3</span>
+          </div>
+        </div>
+        <div class="lesson-card">
+          <img src="image/guitar.png" alt="Strumming">
+          <div>
+            <h3>Strumming</h3>
+            <span>Lesson 4</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="panel-premium">
+        <div class="lesson-card paid" onclick="openPopup()">
+          <img src="image/guitar.png" alt="Upper Extensions">
+          <div>
+            <h3>Upper Extensions</h3>
+            <span>Lesson 5</span>
+          </div>
+        </div>
+        <div class="lesson-card paid" onclick="openPopup()">
+          <img src="image/guitar.png" alt="Chromatic Lines">
+          <div>
+            <h3>Chromatic Lines</h3>
+            <span>Lesson 6</span>
+          </div>
+        </div>
+        <div class="lesson-card paid" onclick="openPopup()">
+          <img src="image/guitar.png" alt="Rhythm Pocket">
+          <div>
+            <h3>Rhythm Pocket</h3>
+            <span>Lesson 7</span>
+          </div>
+        </div>
+        <div class="lesson-card paid" onclick="openPopup()">
+          <img src="image/guitar.png" alt="Solo Concepts">
+          <div>
+            <h3>Solo Concepts</h3>
+            <span>Lesson 8</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Popup -->
+<div id="popup" class="popup">
+  <div class="popup-box">
+    <h2>Unlock Full Course</h2>
+    <p>Access all premium jazz lessons.</p>
+    <button onclick="closePopup()">Upgrade</button>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
